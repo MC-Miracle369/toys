@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "description": "MINE MATE holiday greeting database. Edit this JSON to add or change greeting dates. Global events appear in every language; TW events appear only when the UI language is Traditional Chinese.",
+  "events": [
+    {
+      "id": "new-year",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 1,
+        "day": 1
+      },
+      "messages": {
+        "en": "HAPPY NEW YEAR",
+        "ja": "HAPPY NEW YEAR",
+        "zh": "新年快樂"
+      }
+    },
+    {
+      "id": "valentines-day",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 2,
+        "day": 14
+      },
+      "messages": {
+        "en": "HAPPY VALENTINE'S DAY",
+        "ja": "HAPPY VALENTINE'S DAY",
+        "zh": "情人節快樂"
+      }
+    },
+    {
+      "id": "international-womens-day",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 3,
+        "day": 8
+      },
+      "messages": {
+        "en": "HAPPY WOMEN'S DAY",
+        "ja": "HAPPY WOMEN'S DAY",
+        "zh": "國際婦女節"
+      }
+    },
+    {
+      "id": "pi-day",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 3,
+        "day": 14
+      },
+      "messages": {
+        "en": "HAPPY PI DAY",
+        "ja": "HAPPY PI DAY",
+        "zh": "圓周率日快樂"
+      }
+    },
+    {
+      "id": "international-day-of-happiness",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 3,
+        "day": 20
+      },
+      "messages": {
+        "en": "HAPPY DAY",
+        "ja": "HAPPY DAY",
+        "zh": "國際幸福日"
+      }
+    },
+    {
+      "id": "april-fools",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 4,
+        "day": 1
+      },
+      "messages": {
+        "en": "APRIL FOOLS!",
+        "ja": "APRIL FOOLS!",
+        "zh": "愚人節快樂"
+      }
+    },
+    {
+      "id": "earth-day",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 4,
+        "day": 22
+      },
+      "messages": {
+        "en": "HAPPY EARTH DAY",
+        "ja": "HAPPY EARTH DAY",
+        "zh": "世界地球日"
+      }
+    },
+    {
+      "id": "labor-day",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 5,
+        "day": 1
+      },
+      "messages": {
+        "en": "HAPPY LABOR DAY",
+        "ja": "HAPPY LABOR DAY",
+        "zh": "勞動節快樂"
+      }
+    },
+    {
+      "id": "mothers-day",
+      "region": "global",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 5,
+        "weekday": 0,
+        "nth": 2
+      },
+      "messages": {
+        "en": "HAPPY MOTHER'S DAY",
+        "ja": "HAPPY MOTHER'S DAY",
+        "zh": "母親節快樂"
+      }
+    },
+    {
+      "id": "world-environment-day",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 6,
+        "day": 5
+      },
+      "messages": {
+        "en": "PROTECT OUR PLANET",
+        "ja": "PROTECT OUR PLANET",
+        "zh": "世界環境日"
+      }
+    },
+    {
+      "id": "world-oceans-day",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 6,
+        "day": 8
+      },
+      "messages": {
+        "en": "PROTECT OUR OCEANS",
+        "ja": "PROTECT OUR OCEANS",
+        "zh": "世界海洋日"
+      }
+    },
+    {
+      "id": "fathers-day-international",
+      "region": "global",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 6,
+        "weekday": 0,
+        "nth": 3
+      },
+      "messages": {
+        "en": "HAPPY FATHER'S DAY",
+        "ja": "HAPPY FATHER'S DAY",
+        "zh": "父親節快樂"
+      }
+    },
+    {
+      "id": "world-photography-day",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 8,
+        "day": 19
+      },
+      "messages": {
+        "en": "HAPPY WORLD PHOTO DAY",
+        "ja": "HAPPY WORLD PHOTO DAY",
+        "zh": "世界攝影日"
+      }
+    },
+    {
+      "id": "international-day-of-peace",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 9,
+        "day": 21
+      },
+      "messages": {
+        "en": "PEACE FOR EVERYONE",
+        "ja": "PEACE FOR EVERYONE",
+        "zh": "願世界和平"
+      }
+    },
+    {
+      "id": "international-coffee-day",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 10,
+        "day": 1
+      },
+      "messages": {
+        "en": "HAPPY COFFEE DAY",
+        "ja": "HAPPY COFFEE DAY",
+        "zh": "國際咖啡日"
+      }
+    },
+    {
+      "id": "world-animal-day",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 10,
+        "day": 4
+      },
+      "messages": {
+        "en": "LOVE ANIMALS",
+        "ja": "LOVE ANIMALS",
+        "zh": "世界動物日"
+      }
+    },
+    {
+      "id": "halloween",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 10,
+        "day": 31
+      },
+      "messages": {
+        "en": "HAPPY HALLOWEEN",
+        "ja": "HAPPY HALLOWEEN",
+        "zh": "萬聖節快樂"
+      }
+    },
+    {
+      "id": "thanksgiving-us",
+      "region": "global",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 11,
+        "weekday": 4,
+        "nth": 4
+      },
+      "messages": {
+        "en": "HAPPY THANKSGIVING",
+        "ja": "HAPPY THANKSGIVING",
+        "zh": "感恩節快樂"
+      }
+    },
+    {
+      "id": "christmas-eve",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 12,
+        "day": 24
+      },
+      "messages": {
+        "en": "MERRY CHRISTMAS EVE",
+        "ja": "MERRY CHRISTMAS EVE",
+        "zh": "平安夜快樂"
+      }
+    },
+    {
+      "id": "christmas",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 12,
+        "day": 25
+      },
+      "messages": {
+        "en": "MERRY CHRISTMAS",
+        "ja": "MERRY CHRISTMAS",
+        "zh": "聖誕節快樂"
+      }
+    },
+    {
+      "id": "new-years-eve",
+      "region": "global",
+      "rule": {
+        "type": "fixed",
+        "month": 12,
+        "day": 31
+      },
+      "messages": {
+        "en": "HAPPY NEW YEAR'S EVE",
+        "ja": "HAPPY NEW YEAR'S EVE",
+        "zh": "跨年夜快樂"
+      }
+    },
+    {
+      "id": "lunar-new-years-eve",
+      "region": "TW",
+      "rule": {
+        "type": "lunarLastDayOfYear"
+      },
+      "messages": {
+        "zh": "除夕團圓"
+      }
+    },
+    {
+      "id": "lunar-new-year",
+      "region": "TW",
+      "rule": {
+        "type": "lunar",
+        "month": 1,
+        "day": 1
+      },
+      "messages": {
+        "zh": "春節快樂"
+      }
+    },
+    {
+      "id": "lantern-festival",
+      "region": "TW",
+      "rule": {
+        "type": "lunar",
+        "month": 1,
+        "day": 15
+      },
+      "messages": {
+        "zh": "元宵節快樂"
+      }
+    },
+    {
+      "id": "childrens-day-tw",
+      "region": "TW",
+      "rule": {
+        "type": "fixed",
+        "month": 4,
+        "day": 4
+      },
+      "messages": {
+        "zh": "兒童節快樂"
+      }
+    },
+    {
+      "id": "qingming-tw",
+      "region": "TW",
+      "rule": {
+        "type": "fixed",
+        "month": 4,
+        "day": 5
+      },
+      "messages": {
+        "zh": "清明時節"
+      }
+    },
+    {
+      "id": "dragon-boat-festival",
+      "region": "TW",
+      "rule": {
+        "type": "lunar",
+        "month": 5,
+        "day": 5
+      },
+      "messages": {
+        "zh": "端午安康"
+      }
+    },
+    {
+      "id": "fathers-day-tw",
+      "region": "TW",
+      "rule": {
+        "type": "fixed",
+        "month": 8,
+        "day": 8
+      },
+      "messages": {
+        "zh": "父親節快樂"
+      }
+    },
+    {
+      "id": "mid-autumn-festival",
+      "region": "TW",
+      "rule": {
+        "type": "lunar",
+        "month": 8,
+        "day": 15
+      },
+      "messages": {
+        "zh": "中秋節快樂"
+      }
+    },
+    {
+      "id": "teachers-day-tw",
+      "region": "TW",
+      "rule": {
+        "type": "fixed",
+        "month": 9,
+        "day": 28
+      },
+      "messages": {
+        "zh": "教師節快樂"
+      }
+    },
+    {
+      "id": "national-day-tw",
+      "region": "TW",
+      "rule": {
+        "type": "fixed",
+        "month": 10,
+        "day": 10
+      },
+      "messages": {
+        "zh": "雙十國慶"
+      }
+    }
+  ]
+}
